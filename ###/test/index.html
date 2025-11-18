@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyages - Trouvez des hébergements uniques</title>
+    <style>
+        /* Styles CSS */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .logo img {
+            height: 40px;
+        }
+
+        .search-bar input {
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 1rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        .hero {
+            background-image: url('hero-background.jpg');
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+
+        .hero-content h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-button {
+            padding: 0.75rem 1.5rem;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .filters {
+            padding: 1rem;
+            background-color: #f9f9f9;
+        }
+
+        .filters form {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .filters input, .filters select {
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .accommodations {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding: 1rem;
+        }
+
+        .accommodation-card {
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            overflow: hidden;
+            width: calc(33.333% - 1rem);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .accommodation-card img {
+            width: 100%;
+            height: auto;
+        }
+
+        .accommodation-card h2 {
+            font-size: 1.5rem;
+            margin: 0.5rem;
+        }
+
+        .accommodation-card p {
+            margin: 0.5rem;
+        }
+
+        .accommodation-card button {
+            padding: 0.5rem 1rem;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 0.5rem;
+        }
+
+        .pagination {
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .pagination button {
+            padding: 0.5rem 1rem;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 0 0.5rem;
+        }
+
+        .trending-destinations {
+            padding: 1rem;
+            background-color: #f9f9f9;
+        }
+
+        .trending-destinations h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .destination-card {
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .destination-card img {
+            width: 100%;
+            height: auto;
+        }
+
+        .destination-card p {
+            margin: 0.5rem;
+        }
+
+        .reviews {
+            padding: 1rem;
+        }
+
+        .reviews h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .reviews p {
+            margin: 0.5rem 0;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="/"><img src="logo.png" alt="Logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#hotels">Hôtels</a></li>
+                <li><a href="#flights">Vols</a></li>
+                <li><a href="#rentals">Locations</a></li>
+                <li><a href="#activities">Activités</a></li>
+                <li><a href="#login">Connexion/Inscription</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Trouvez des hébergements uniques pour votre prochain voyage</h1>
+            <button class="cta-button">Rechercher</button>
+        </div>
+    </section>
+
+    <section class="filters">
+        <form>
+            <input type="text" placeholder="Lieu" id="location" autocomplete="off">
+            <input type="date" id="start-date">
+            <input type="date" id="end-date">
+            <input type="number" placeholder="Nombre de personnes" id="people">
+            <input type="number" placeholder="Nombre de chambres" id="rooms">
+            <div class="options">
+                <label for="min-price">Prix min:</label>
+                <input type="number" id="min-price">
+                <label for="max-price">Prix max:</label>
+                <input type="number" id="max-price">
+                <label for="type">Type d'hébergement:</label>
+                <select id="type">
+                    <option value="hotel">Hôtel</option>
+                    <option value="airbnb">Airbnb</option>
+                    <option value="hostel">Auberge</option>
+                </select>
+                <label for="stars">Étoiles:</label>
+                <input type="number" id="stars" min="1" max="5">
+                <label for="amenities">Commodités:</label>
+                <input type="text" id="amenities" placeholder="Wi-Fi, piscine, etc.">
+            </div>
+            <button type="submit">Rechercher</button>
+        </form>
+    </section>
+
+    <section class="accommodations">
+        <div class="accommodation-card">
+            <img src="hotel1.jpg" alt="Hôtel 1">
+            <h2>Nom de l'hôtel</h2>
+            <p>Lieu - ★ 4.5</p>
+            <p>Prix par nuit: 100€</p>
+            <button>Voir disponibilités</button>
+        </div>
+        <!-- Répéter pour chaque hébergement -->
+    </section>
+    <div class="pagination">
+        <button>Précédent</button>
+        <button>Suivant</button>
+    </div>
+
+    <section class="trending-destinations">
+        <h2>Destinations tendances</h2>
+        <div class="destination-card">
+            <img src="destination1.jpg" alt="Destination 1">
+            <p>Nom de la ville - Prix moyen: 120€</p>
+        </div>
+        <!-- Répéter pour chaque destination -->
+    </section>
+
+    <section class="reviews">
+        <h2>Avis clients</h2>
+        <p>"Super emplacement, personnel accueillant !" - Jean D.</p>
+        <!-- Répéter pour chaque avis -->
+    </section>
+
+    <footer>
+        <div class="useful-links">
+            <a href="#help">Aide</a>
+            <a href="#terms">CGV</a>
+            <a href="#privacy">Confidentialité</a>
+        </div>
+        <div class="social-media">
+            <a href="#facebook">Facebook</a>
+            <a href="#twitter">Twitter</a>
+            <a href="#instagram">Instagram</a>
+        </div>
+        <p>&copy; 2023 VotreSite. Tous droits réservés.</p>
+    </footer>
+
+    <script>
+        // Exemple de script pour l'autocomplétion
+        document.getElementById('location').addEventListener('input', function() {
+            // Logique d'autocomplétion ici
+        });
+
+        // Exemple de script pour la gestion des dates
+        document.getElementById('start-date').addEventListener('change', function() {
+            const startDate = new Date(this.value);
+            const endDateInput = document.getElementById('end-date');
+            endDateInput.min = this.value;
+            if (new Date(endDateInput.value) < startDate) {
+                endDateInput.value = '';
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+    "autoload": {
+        "psr-4": {
+            "app\\": "app/",
+            "controllers\\": "controllers/",
+            "services\\": "services/",
+            "logs\\": "logs/",
+            "constantes\\": "constantes/",
+            "http\\": "http/"
+        }
+    }
+}

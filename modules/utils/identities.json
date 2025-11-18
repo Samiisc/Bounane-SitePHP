@@ -1,0 +1,18 @@
+{
+   "templates":{
+      "ace32d031de73654470983180910e6d62148f42a":{
+         "author":"Mathias KEITA",
+         "Menus":5,
+         "Price":88,
+         "conception":"11\/10\/2020",
+         "paied":"Y"
+      },
+      "fbb5f8d577c88f9a173bd446aca5b875b7ec1852":{
+         "author":"Mathias Clavn",
+         "Menus":3,
+         "Price":10,
+         "conception":"02\/10\/2020",
+         "paied":"N"
+      }
+   }
+}

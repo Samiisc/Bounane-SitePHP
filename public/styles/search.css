@@ -1,0 +1,401 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 16 avr. 2023, 16:46:58
+    Author     : A621267
+*/
+.search_field {
+	padding: 0px;
+	/*float: left;
+	clear: left;
+	height: 70px;
+	margin-top: -20px;*/
+	margin-right: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	color: #09F;
+}
+.topcat_left a , .topcat_right a    {
+	clear: left;
+	float: left;
+	color: #FFF;
+	font-size: 14px;
+	padding: 5px;
+}
+.topcat_left a:hover ,.topcat_right a:hover{
+	color: #FFF;
+	background-color: #494949;
+	padding: 5px;
+}
+.topcat_left {
+	/*height: 180px;
+	width: 160px;*/
+	color: #EDEDED;
+	float: left;
+	/*clear: left;*/
+}
+.topcat_right {
+	/*height: 180px;
+	width: 160px;*/
+	color: #EDEDED;
+	float: left;
+	/*margin-left: 10px;*/
+}
+#search_bar {
+	min-height: 211px;
+	/*width: 100%;*/
+	/*margin-top: -70px;*/
+	clear: both;
+}
+
+/* This matchs tabs displaying to thier associated radio inputs */
+.tab1:checked ~ .tab1, .tab2:checked ~ .tab2, .tab3:checked ~ .tab3 {
+    display: block;
+}
+.tab1, .tab2, .tab3 {
+	float: left;
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	color: #FFF;
+	letter-spacing: 1px;
+}
+
+/* Set the size and font of the tab widget */
+.tabGroup {
+    width: 100%;
+    /*margin-bottom: 20px;*/
+    height: auto;
+}
+
+.tabGroup > input[type="radio"] + label {
+    display: inline-block;
+    border-radius: 5px 5px 0 0;
+    -moz-border-radius: 5px 5px 0 0;
+    -webkit-border-radius: 5px 5px 0 0;
+    border-bottom: 0;
+}
+ 
+/* Move Radio Buttons off screen and out of site */
+.tabGroup > input[type="radio"] {
+    position: absolute;
+    left:-100px;
+    top:-100px;
+    display:none;
+}
+ 
+/* Focused tabs need to be highlighted as such */
+.tabGroup > input[type="radio"]:focus + label {
+}
+ 
+/* Checked tabs must be white with the bottom border removed */
+.tabGroup > input[type="radio"]:checked + label {
+    font-weight: bold;
+    position: relative;
+    z-index: 10;
+}
+ 
+/* The tab content must fill the widgets size and have a nice border */
+.tabGroup > div {
+    display: none;
+    background-color: #FFF;
+    height: 100%;
+    overflow: auto;
+    margin-top: 3px;
+    /*padding-top: 5px;*/
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+}
+.tabGroup #jumpMenu {
+    width: 300px;
+    margin-top: 20px;
+    height: 30px;
+    clear: left;
+    float: left;
+}
+.tabGroup > label {
+    margin-bottom: 0.5px;
+}
+#buyers_tab {
+	height: 51px;
+	width: 218px;
+	float: left;
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	position: relative;
+	left: 0px;
+	top: 0px;
+	right: 0px;
+	bottom: 0px;
+}
+#sellers_tab {
+	height: 51px;
+	width: 200px;
+	float: left;
+	position: relative;
+	left: -20px;
+	top: 0px;
+	right: 0px;
+	bottom: 0px;
+}
+#brokers_tab {
+	height: 51px;
+	width: 210px;
+	float: left;
+	position: relative;
+	left: -40px;
+	top: 0px;
+	right: 0px;
+	bottom: 0px;
+}
+#buyers_tab h1, #sellers_tab h1, #brokers_tab h1 {
+	margin-left: 35px;
+	color: #FFF;
+	float: left;
+	padding-top: 0px;
+	padding-right: 0px;
+	padding-left: 0px;
+	letter-spacing: 3px;
+	line-height: 50px;
+	font-size: 22px;
+}
+#buyers_search , #sellers_search, #brokers_search{
+    /*height: 250px;*/
+    height: auto;
+    /*width: 660px;*/
+    top: 0px;
+    bottom: 0px;
+    /*position: relative;*/
+    z-index: 5;
+    /*float: left;*/
+}
+#buyers_topcat ,#sellers_topcat,#brokers_topcat{
+    min-height: 210px;
+    /*height: auto;
+    width: 390px;*/
+    left: 0px;
+    /*position: relative;*/
+    z-index: 6;
+    /*float: left;*/
+    /*margin-left: 2px;*/
+}
+#buyers_search{
+    background-color: #4DA0AD;	
+}
+#buyers_topcat{
+    background-color: #FA9068;	
+}
+
+
+
+
+
+#brokers_topcat {
+	background-image: linear-gradient(#666,#333);
+	
+}
+
+#sellers_search{
+	background-color: #FA9068;
+	background-image: linear-gradient(#FA9068,#FA7E57);
+}
+#sellers_topcat {
+    background-color: #4DA0AD;	
+}
+
+#brokers_search , #brokers_topcat{
+	background-color: #EBBB57;
+}
+#buyers_search a , #sellers_search a, #brokers_search a{
+	float: left;
+	clear: left;
+	color: #FFF;
+	text-decoration: underline;
+}
+.jump_menu {
+	color: #666;
+	border: thin solid #CCC;
+	background-color: #FFF;
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	letter-spacing: 1px;
+	font-size: 14px;
+	height: 30px;
+}
+.min_max  {
+	height: 30px;
+	width: 120px;
+	float: left;
+	margin-left: 40px;
+	text-indent: 3px;
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	letter-spacing: 1px;
+}
+.keywords  {
+	height: 30px;
+	width: 283px;
+	float: left;
+	margin-left: 40px;
+	text-indent: 3px;
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	letter-spacing: 1px;
+}
+#buyers_search .jump_menu ,#buyers_search .min_max, #buyers_search .keywords {
+	color: #40909E;
+	border: thin none #FFF;
+	background-image: linear-gradient(#FFF,#B9DADE);
+}
+#sellers_search .jump_menu ,#sellers_search .min_max, #sellers_search .keywords{
+	color: #FA7E57;
+	border: thin none #FFF;
+	background-color: #FFF;
+}
+#brokers_search .jump_menu ,#brokers_search .min_max, #brokers_search .keywords{
+	color: #7F7F7F;
+	border: thin none #FFF;
+	background-color: #FFF;
+}
+#search_bar .jump_menu:hover, #search_bar .min_max:hover, #search_bar .keywords:hover{
+	color: #333;
+}
+.email_input,.submit_button,.login_input, .wishlist_button,.contact_button {
+	-webkit-box-shadow: 
+      inset 0 0 4px  rgba(0,0,0,0.1),
+            0 0 16px rgba(0,0,0,0.1);
+	-moz-box-shadow: 
+      inset 0 0 8px  rgba(0,0,0,0.1),
+            0 0 16px rgba(0,0,0,0.1);
+	box-shadow: 
+      inset 0 0 4px  rgba(0,140,141,0.1),
+            8 0 16px rgba(0,140,141,0.1);
+
+}
+#search_bar  .submit_button{
+	float: left;
+	margin-left: 40px;
+	text-indent: 3px;
+	background-color: #4A4A4A;
+	margin-top: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+}
+#buyers_search  .submit_button {
+	color: #9CC;
+}
+#sellers_search  .submit_button {
+	color: #FA9068;
+}
+#brokers_search  .submit_button {
+	color: #EBBB57;
+}
+#search_bar  .submit_button:hover{
+	background-color: #333;
+}
+#buyers_search a:hover, #sellers_search a:hover, #brokers_search a:hover{
+	color: #333;
+}
+.search_form {
+	float: left;
+	clear: left;
+}
+
+#hide_show {
+	/*margin-left: 39.5%;*/
+	/*position: relative;*/
+	z-index: 1;
+	/*top: -6px;*/
+	width: 250px;
+	height: 55px;
+	background-position: -8px;
+        cursor:pointer;
+}
+#hide_show h1{
+	color: #CCC;
+	letter-spacing: 2px;
+	/*padding-left: 75px;*/
+	position: relative;
+	/*top: -5px;*/
+        text-align: center;
+        font-size: 18px;
+	/*padding: 0px;*/
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	/*float: left;*/
+        line-height: 50px;
+}
+#hide_show h1:hover{
+	color: #FFF;
+}#mag_glass {
+	height: 20px;
+	width: 20px;
+	position: relative;
+	left: 167px;
+	top: 14px;
+}
+
+#btn-search{
+    border-radius: 5px;
+    width: 100%;
+    background: #4DA0AD;
+}
+.newsletterBtn{
+    background: #4DA0AD;
+}
+.hideShowDiv{
+    padding-left: 38%;
+}
+
+@media (min-width: 1200px) {
+    .hideShowDiv{
+        padding-left: 39%;
+    }
+}
+@media (max-width: 890px) {
+    .hideShowDiv{
+        padding-left: 30%;
+    }
+    /*.price-slider {
+        width: 95%;
+    }*/
+}
+@media (max-width: 834px) {
+    .hideShowDiv{
+        padding-left: 30%;
+    }
+}
+@media (max-width: 768px) {
+    .hideShowDiv{
+        padding-left: 30%;
+    }
+}
+@media (max-width: 490px) {
+    .form-select{
+        margin-top: 5px;
+    }
+    #btn-search{
+        margin-top: 5px;
+    }
+    .hideShowDiv{
+        padding-left: 10%;
+    }
+}
+@media (max-width: 390px) {
+    .form-select{
+        margin-top: 5px;
+    }
+    #btn-search{
+        margin-top: 5px;
+    }
+    .hideShowDiv{
+        padding-left: 5%;
+    }
+}
+@media (max-width: 360px) {
+    
+    .hideShowDiv{
+        padding-left: 0;
+    }
+}
+

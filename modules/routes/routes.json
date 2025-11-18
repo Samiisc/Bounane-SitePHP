@@ -1,0 +1,1449 @@
+{
+    "home": {
+        "home": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "home",
+            "controllers": "Home",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "partenaires": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "partenaires",
+            "controllers": "Partenaire",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["PartenaireContactForm"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "a-propos-de-nous": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "a-propos",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "nous-contacter": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "global-view-contact",
+            "controllers": "Contact",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["MemberContactForm"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "cookies": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "cookies",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "aides": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "aides",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "faqs": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "faq",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "plan-du-site": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "plan",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "mentions-legales": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "mentions",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "confidentialites": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "confidentialites",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "contrat-de-services": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "contrats",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "nos-conseils": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "conseils",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "tableau-de-bord": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "dashboard",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "maintenance": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "maintenance",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "test-envoi-mails": {
+            "headers": "main",
+            "screens": "Home",
+            "templates": "home",
+            "views": "testMails",
+            "controllers": "testMails",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        }
+    },
+    "authentification":{
+        "acces-membres": {
+            "headers": "main",
+            "screens": "Authent",
+            "templates": "home",
+            "views": "membres-connection",
+            "controllers": "Authenticator",
+            "functions": "",
+            "databases": "",
+            "services": "Authenticator",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["MemberUserForm"],
+            "pathParams": {
+                "application":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "acces-admin": {
+            "headers": "main",
+            "screens": "Authent",
+            "templates": "home",
+            "views": "admin-connection",
+            "controllers": "Authenticator",
+            "functions": "",
+            "databases": "",
+            "services": "Authenticator",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["MemberAdminForm"],
+            "pathParams": {
+                "application":""
+            },
+            "requestParams": {},
+            "protect": true
+        },
+        "inscription-membres": {
+            "headers": "main",
+            "screens": "Authent",
+            "templates": "home",
+            "views": "membres-inscription",
+            "controllers": "Authenticator",
+            "functions": "",
+            "databases": "",
+            "services": "Authenticator",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["MemberInscriptionForm"],
+            "pathParams": {
+                "application":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "activation-inscription-membre": {
+            "headers": "main",
+            "screens": "Authent",
+            "templates": "home",
+            "views": "membres-empty",
+            "controllers": "Authenticator",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["MemberDysfonctionnementForm"],
+            "pathParams": {
+                "application":"",
+                "activation":"",
+                "ident":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "desinscription-membre": {
+            "headers": "main",
+            "screens": "Authent",
+            "templates": "home",
+            "views": "home",
+            "controllers": "Authenticator",
+            "functions": "",
+            "databases": "",
+            "services": "Authenticator",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {
+                "application":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "deconnexion": {
+            "headers": "main",
+            "screens": "Authent",
+            "templates": "home",
+            "views": "membres-empty",
+            "controllers": "Authenticator",
+            "functions": "",
+            "databases": "",
+            "services": "Authenticator",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "application":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "update-password": {
+            "headers": "main",
+            "screens": "Authent",
+            "templates": "home",
+            "views": "membres-update-password",
+            "controllers": "Authenticator",
+            "functions": "",
+            "databases": "",
+            "services": "Authenticator",
+            "forms": ["MemberPasswordForm","MemberDysfonctionnementForm"],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "application":"",
+                "activation":"",
+                "ident":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "forget-password": {
+            "headers": "main",
+            "screens": "Authent",
+            "templates": "home",
+            "views": "membres-forget-password",
+            "controllers": "Authenticator",
+            "functions": "",
+            "databases": "",
+            "services": "Authenticator",
+            "forms": ["MemberPasswordForm","MemberDysfonctionnementForm"],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "application":""
+            },
+            "requestParams": {},
+            "protect": false
+        }
+    },
+    "membre": {
+        "espace-membre": {
+            "headers": "main",
+            "screens": "Membre",
+            "templates": "membre",
+            "views": "membres-dashboard",
+            "controllers": "Membres",
+            "functions": "",
+            "databases": "Membres",
+            "services": "Authenticator",
+            "forms": ["EtudesFormOrientation","EtudesFormVisa","EtudesFormLogement","EtudesFormBillet","EtudesFormBourse","EtudesFormPreinscription","MemberPasswordForm","MemberProfilForm"],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "application":"",
+                "operation":""
+            },
+            "requestParams": {
+                "xid":""
+            },
+            "protect": true
+        },
+        "ma-bibliotheque": {
+            "headers": "main",
+            "screens": "Membre",
+            "templates": "home",
+            "views": "membre-bibliotheque",
+            "controllers": "Bibliotheque",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["BibliothequeMembre"],
+            "pathParams": {
+                "application":""
+            },
+            "requestParams": {},
+            "protect": false
+        }
+    },
+    "admin": {
+        "espace-admin": {
+            "headers": "main",
+            "screens": "Administration",
+            "templates": "admin",
+            "views": "admin-dashboard",
+            "controllers": "Administration",
+            "functions": "",
+            "databases": "Admin",
+            "services": "",
+            "forms": ["TraitementDossierForm"],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "application":"",
+                "typeObjet":""
+            },
+            "requestParams": {
+                "pid":"",
+                "rid":"",
+                "xid":""
+            },
+            "protect": true
+        },
+        "traitement-dossier": {
+            "headers": "main",
+            "screens": "Administration",
+            "templates": "blank",
+            "views": "admin-process-etudes",
+            "controllers": "Administration",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "forms": ["TraitementDossierForm"],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "operation":"",
+                "dossier":""
+            },
+            "requestParams": {},
+            "protect": true
+        },
+        "traitement-annonces": {
+            "headers": "main",
+            "screens": "Administration",
+            "templates": "blank",
+            "views": "admin-process-immobiliers",
+            "controllers": "Administration",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "typeimmo":"",
+                "numeroimmo":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "immobiliers-dashboard": {
+            "headers": "main",
+            "screens": "Administration",
+            "templates": "blank",
+            "views": "admin-immobiliers-dashboard",
+            "controllers": "Administration",
+            "functions": "",
+            "databases": "Admin",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "action":""
+            },
+            "requestParams": {
+                "pid":"",
+                "rid":""
+            },
+            "protect": false
+        },
+        "partenaires": {
+            "headers": "main",
+            "screens": "Administration",
+            "templates": "blank",
+            "views": "admin-process-partenariat",
+            "controllers": "Partenaire",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "application":"",
+                "record":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "declaration-immobiliere": {
+            "headers": "main",
+            "screens": "Administration",
+            "templates": "blank",
+            "views": "admin-process-declaration",
+            "controllers": "Administration",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "application":"",
+                "record":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "location-materiels": {
+            "headers": "main",
+            "screens": "Administration",
+            "templates": "blank",
+            "views": "admin-process-materiels",
+            "controllers": "Administration",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {
+                "application":"",
+                "record":""
+            },
+            "requestParams": {
+                "print":""
+            },
+            "protect": false
+        }
+    },
+    "immobiliers": {
+        "home": {
+            "headers": "main",
+            "screens": "Immobiliers",
+            "templates": "common",
+            "views": "immobiliers-home",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "ImmoHomePreload",
+                "after": ""
+            },
+            "forms": ["ImmobiliersSearchForm"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "faire-une-annonce": {
+            "headers": "main",
+            "screens": "Immobiliers",
+            "templates": "common",
+            "views": "immobiliers-faire-une-annonce",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "ImmoHomePreload",
+                "after": ""
+            },
+            "forms": ["ImmobiliersSearchForm"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "publier-une-annonce": {
+            "headers": "main",
+            "screens": "ImmobiliersAnnoncer",
+            "templates": "common",
+            "views": "immobiliers-annoncer",
+            "controllers": "Immobiliers",
+            "functions": "",
+            "databases": "ImmobiliersAnnoncer",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [
+                "ImmobiliersSearchForm",
+                "ImmobiliersFormChambre",
+                "ImmobiliersFormStudio",
+                "ImmobiliersFormAppartement",
+                "ImmobiliersFormBureau",
+                "ImmobiliersFormVillas",
+                "ImmobiliersFormTerrains",
+                "ImmobiliersFormClients"
+            ],
+            "pathParams": {
+                "typeUser" : "",
+                "typeAnn" : "",
+                "typeBien" : ""
+            },
+            "requestParams": {},
+            "protect": true
+        },
+        "mes-favoris": {
+            "headers": "main",
+            "screens": "Favoris",
+            "templates": "common",
+            "views": "favoris",
+            "controllers": "Favoris",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["ImmobiliersSearchForm"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "demande-de-partenariat": {
+            "headers": "main",
+            "screens": "Immobiliers",
+            "templates": "common",
+            "views": "immobiliers-partenariat",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["ImmobiliersSearchForm"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "demande-de-services": {
+            "headers": "main",
+            "screens": "Immobiliers",
+            "templates": "common",
+            "views": "immobiliers-services",
+            "controllers": "Immobiliers",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["ImmobiliersSearchForm","ImmobiliersFormFicheDeclaration","ImmobiliersAlerteForm"],
+            "pathParams": {
+                "action":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "location-de-materiels": {
+            "headers": "main",
+            "screens": "Immobiliers",
+            "templates": "common",
+            "views": "immobiliers-materiels",
+            "controllers": "Immobiliers",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["ImmobiliersSearchForm","ImmobiliersFormMateriels"],
+            "pathParams": {},
+            "requestParams": {
+                "materiel_id":""
+            },
+            "protect": false
+        },
+        "resultas-recherches": {
+            "headers": "main",
+            "screens": "ImmobiliersRecherche",
+            "templates": "common",
+            "views": "immobiliers-recherche",
+            "controllers": "Immobiliers",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["ImmobiliersSearchForm","ImmobiliersFiltreAppartements","ImmobiliersFiltreChambres","ImmobiliersFiltreStudios","ImmobiliersFiltreVillas","ImmobiliersFiltreTerrains","ImmobiliersFiltreBureaux","ImmobiliersAlerteForm"],
+            "pathParams": {
+                "operation":"",
+                "immobilier":""
+            },
+            "requestParams": {
+                "regionId":"",
+                "villeId":"",
+                "quartierId":""
+            },
+            "protect": false
+        },
+        "details-annonce": {
+            "headers": "main",
+            "screens": "ImmobiliersDetails",
+            "templates": "common",
+            "views": "immobiliers-annonce",
+            "controllers": "Immobiliers",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["ImmobiliersAlerteForm","ImmobiliersSearchForm"],
+            "pathParams": {},
+            "requestParams": {
+                "recordId": ""
+            },
+            "protect": false
+        },
+        "envoyer-message-whatsapp": {
+            "headers": "main",
+            "screens": "Messages",
+            "templates": "common",
+            "views": "whatsapp",
+            "controllers": "UserMessages",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["UserMessages"],
+            "pathParams": {
+                "id":""
+            },
+            "requestParams": {
+                "msg": ""
+            },
+            "protect": false
+        },
+        "emvoyer-message-email": {
+            "headers": "main",
+            "screens": "Messages",
+            "templates": "common",
+            "views": "messages",
+            "controllers": "UserMessages",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["UserMessages"],
+            "pathParams": {
+                "id":""
+            },
+            "requestParams": {
+                "msg": ""
+            },
+            "protect": false
+        },
+        "connexion": {
+            "headers": "main",
+            "screens": "Immobiliers",
+            "templates": "common",
+            "views": "connexion",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["Connexion"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        }
+    },
+    
+    "emplois": {
+        "home": {
+            "headers": "main",
+            "screens": "Emplois",
+            "templates": "common",
+            "views": "emplois-home",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "offres": {
+            "headers": "main",
+            "screens": "Emplois",
+            "templates": "common",
+            "views": "emplois-home",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "ajouter-une-offre": {
+            "headers": "main",
+            "screens": "Emplois",
+            "templates": "common",
+            "views": "employer_dashboard",
+            "controllers": "Emplois",
+            "functions": "",
+            "databases": "Emplois",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        }
+    },
+
+
+    "etudes": {
+        "home": {
+            "headers": "main",
+            "screens": "Etudes",
+            "templates": "common",
+            "views": "etudes-home",
+            "controllers": "Etudes",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["MemberInscriptionForm"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "validation-engagement": {
+            "headers": "main",
+            "screens": "Etudes",
+            "templates": "common",
+            "views": "etudes-engagements",
+            "controllers": "Etudes",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["EtudesFormEngagement"],
+            "pathParams": {
+                "operation":"",
+                "cdossier":"",
+                "rpaiement":""
+            },
+            "requestParams": {
+                "cxfrm":"",
+                "cxrs":""
+            },
+            "protect": false
+        },
+        "paiement-frais-dossier": {
+            "headers": "main",
+            "screens": "Etudes",
+            "templates": "common",
+            "views": "etudes-paiement-frais",
+            "controllers": "Etudes",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {
+                "operation":"",
+                "cdossier":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "impression-recus": {
+            "headers": "main",
+            "screens": "Etudes",
+            "templates": "blank",
+            "views": "etudes-impression-recus",
+            "controllers": "Etudes",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {
+                "operation":"",
+                "cdossier":"",
+                "rpaiement":""
+            },
+            "requestParams": {
+                "cxfrm":""
+            },
+            "protect": false
+        },
+        "pre-inscription": {
+            "headers": "main",
+            "screens": "Etudes",
+            "templates": "common",
+            "views": "etudes-preinscriptions",
+            "controllers": "Etudes",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["EtudesFormPreinscription","SelectPaysForm"],
+            "pathParams": {
+                "pays":""
+            },
+            "requestParams": {},
+            "protect": false
+        },
+        "achat-billet-avion": {
+            "headers": "main",
+            "screens": "Etudes",
+            "templates": "common",
+            "views": "etudes-billets",
+            "controllers": "Etudes",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["EtudesFormBillet"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "demande-de-visa": {
+            "headers": "main",
+            "screens": "Etudes",
+            "templates": "common",
+            "views": "etudes-visas",
+            "controllers": "Etudes",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["EtudesFormVisa"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "accueil-et-orientation": {
+            "headers": "main",
+            "screens": "Etudes",
+            "templates": "common",
+            "views": "etudes-orientations",
+            "controllers": "Etudes",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["EtudesFormOrientation"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "logement": {
+            "headers": "main",
+            "screens": "Etudes",
+            "templates": "common",
+            "views": "etudes-logements",
+            "controllers": "Etudes",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["EtudesFormLogement"],
+            "pathParams": {},
+            "requestParams": {
+                "_x-display":""
+            },
+            "protect": false
+        },
+        "bourses-et-aides": {
+            "headers": "main",
+            "screens": "Etudes",
+            "templates": "common",
+            "views": "etudes-bourses",
+            "controllers": "Etudes",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": ["EtudesFormBourse"],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        }
+    },
+    "voyages": {
+        "home": {
+            "headers": "main",
+            "screens": "Voyages",
+            "templates": "common",
+            "views": "voyages",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "forms": [],
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        }
+    },
+    "notfound": {
+        "notfound": {
+            "headers": "main",
+            "screens": "_404",
+            "templates": "home",
+            "views": "_404",
+            "controllers": "",
+            "functions": "",
+            "databases": "",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        }
+    },    
+    "ajax": {
+        "type-immobiliers": {
+            "headers": "",
+            "screens": "ajax\\TypeImmobiliers",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "JQuery",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": ["ImmobiliersTypeAnnonces"],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "list-villes": {
+            "headers": "",
+            "screens": "ajax\\Villes",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "list-quartiers": {
+            "headers": "",
+            "screens": "ajax\\Quartiers",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "add-to-favorites": {
+            "headers": "",
+            "screens": "ajax\\Favorites",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "whatsapp-response-messages": {
+            "headers": "",
+            "screens": "ajax\\Whatsapp",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "admin-load-object-by-id": {
+            "headers": "",
+            "screens": "ajax\\Administration",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "JQuery",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "admin-delete-object-by-id": {
+            "headers": "",
+            "screens": "ajax\\Administration",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "JQuery",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": ["AdminOperationsForm"],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "admin-change-statut-object-by-id": {
+            "headers": "",
+            "screens": "ajax\\Administration",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "JQuery",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "admin-save-new-object": {
+            "headers": "",
+            "screens": "ajax\\Administration",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "JQuery",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": ["AdminOperationsForm"],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "admin-update-object": {
+            "headers": "",
+            "screens": "ajax\\Administration",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "JQuery",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": ["AdminOperationsForm"],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "cron-tab-process": {
+            "headers": "",
+            "screens": "ajax\\Administration",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "JQuery",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": true
+        },
+        "admin-process-operation": {
+            "headers": "",
+            "screens": "ajax\\Administration",
+            "templates": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "JQuery",
+            "functions": "",
+            "databases": "JQuery",
+            "services": "",
+            "forms": ["AdminOperationsForm"],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "emplois-list-secteurs": {
+            "headers": "",
+            "templates": "ajax\\EmploisSecteurs",
+            "squelettes": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "",
+            "functions": "",
+            "databases": "ajaxSql",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        },
+        "emplois-list-specialites": {
+            "headers": "",
+            "templates": "ajax\\EmploisQualifications",
+            "squelettes": "ajax",
+            "views": "ajax/fantom",
+            "controllers": "",
+            "functions": "",
+            "databases": "ajaxSql",
+            "services": "",
+            "forms": [],
+            "interceptors": {
+                "before": "",
+                "after": ""
+            },
+            "pathParams": {},
+            "requestParams": {},
+            "protect": false
+        }
+    }
+}

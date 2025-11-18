@@ -1,0 +1,12 @@
+[
+    {
+        "user_email": "mrfalliloudiouf@gmail.com",
+        "hotel_id": 1,
+        "hotel_name": "H\u00f4tel Parisien",
+        "check_in": "2025-04-26",
+        "check_out": "2025-04-30",
+        "guests": 1,
+        "total_price": 480,
+        "created_at": "2025-04-25 15:07:38"
+    }
+]

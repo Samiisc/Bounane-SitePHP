@@ -1,0 +1,1590 @@
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746317089.7763
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746317126.6225
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746317315.7021
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746317981.4595
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746318111.3791
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746318171.4371
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746319671.1804
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746319673.0424
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746321144.0498
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746321741.2598
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746323220.7554
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746323232.7291
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746323373.4219
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746324968.3203
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325378.1728
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325956.2506
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325956.5538
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325956.7004
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325956.8646
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325957.0227
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325957.1812
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325957.4968
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325957.6544
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325957.9848
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746325958.1455
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746326051.2914
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746326765.47
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746328021.4846
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746328958.1491
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746329879.1308
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746330004.3582
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746332525.334
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746333260.0216
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746333261.1122
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Contact.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746333262.0708
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746333265.0576
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Authenticator.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746333265.7081
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746333267.228
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Traitement du formulaire soumis EtudesFormPreinscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746333268.2434
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue logement
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue logement
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue logement
+[INFO  ] 04-05-2025 - engine\Dispatcher
+[INFO  ] 04-05-2025 - engine\Dispatcher - Kernel App Loading...
+[ERROR ] 04-05-2025 - engine\Dispatcher - addslashes(): Passing null to parameter #1 ($string) of type string is deprecated - /home2/boubadtp/public_html/databases/Application.php - 1052
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746335482.3577
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746336136.5071
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746336991.598
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746338434.4593
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746339314.4367
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746339759.7807
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746342176.3163
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746342177.6512
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Contact.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746342182.2922
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Traitement du formulaire soumis MemberContactForm
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Contact.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746342186.1136
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - engine\Dispatcher
+[INFO  ] 04-05-2025 - engine\Dispatcher - Kernel App Loading...
+[ERROR ] 04-05-2025 - engine\Dispatcher - addslashes(): Passing null to parameter #1 ($string) of type string is deprecated - /home2/boubadtp/public_html/databases/Application.php - 433
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746342194.4367
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Authenticator.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746342201.1975
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746342207.0074
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Traitement du formulaire soumis EtudesFormPreinscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746342212.9775
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue logement
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue logement
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue logement
+[INFO  ] 04-05-2025 - engine\Dispatcher
+[INFO  ] 04-05-2025 - engine\Dispatcher - Kernel App Loading...
+[ERROR ] 04-05-2025 - engine\Dispatcher - addslashes(): Passing null to parameter #1 ($string) of type string is deprecated - /home2/boubadtp/public_html/databases/Application.php - 1052
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746342916.972
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746343372.8984
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746343898.3402
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746343898.4843
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746343898.5874
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746343905.6151
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746343905.8004
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746343905.8237
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746344482.9637
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746346931.1028
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746349542.9418
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746349544.1176
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746349756.8337
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746350528.2112
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354147.7943
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354297.5503
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354304.9379
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354308.8204
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354314.5795
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354318.1205
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354322.8411
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354327.8526
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354333.3107
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354341.3509
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354344.97
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746354357.884
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue notfound
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746358261.8277
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746361389.7372
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746361851.0729
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746362332.9619
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746362334.4666
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746362590.5295
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746365110.831
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746365115.3662
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Contact.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746365119.2242
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Traitement du formulaire soumis MemberContactForm
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Contact.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746365126.7649
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - engine\Dispatcher
+[INFO  ] 04-05-2025 - engine\Dispatcher - Kernel App Loading...
+[ERROR ] 04-05-2025 - engine\Dispatcher - addslashes(): Passing null to parameter #1 ($string) of type string is deprecated - /home2/boubadtp/public_html/databases/Application.php - 433
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746365146.7083
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Authenticator.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746365149.9468
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746365152.7477
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Traitement du formulaire soumis EtudesFormPreinscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746365160.1167
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue logement
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue logement
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue logement
+[INFO  ] 04-05-2025 - engine\Dispatcher
+[INFO  ] 04-05-2025 - engine\Dispatcher - Kernel App Loading...
+[ERROR ] 04-05-2025 - engine\Dispatcher - addslashes(): Passing null to parameter #1 ($string) of type string is deprecated - /home2/boubadtp/public_html/databases/Application.php - 1052
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746365423.7857
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746366077.6193
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746367135.3798
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746369044.3313
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746370580.8683
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746370586.7231
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Contact.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746370589.3311
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Traitement du formulaire soumis MemberContactForm
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Contact.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue nous-contacter
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746370595.8112
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - engine\Dispatcher
+[INFO  ] 04-05-2025 - engine\Dispatcher - Kernel App Loading...
+[ERROR ] 04-05-2025 - engine\Dispatcher - addslashes(): Passing null to parameter #1 ($string) of type string is deprecated - /home2/boubadtp/public_html/databases/Application.php - 433
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746370607.203
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Authenticator.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue acces-membres
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746370608.0567
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746370610.0714
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Traitement du formulaire soumis EtudesFormPreinscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746370620.343
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue logement
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue logement
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue logement
+[INFO  ] 04-05-2025 - engine\Dispatcher
+[INFO  ] 04-05-2025 - engine\Dispatcher - Kernel App Loading...
+[ERROR ] 04-05-2025 - engine\Dispatcher - addslashes(): Passing null to parameter #1 ($string) of type string is deprecated - /home2/boubadtp/public_html/databases/Application.php - 1052
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746372618.5734
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746372977.5448
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746374946.4426
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375043.2181
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375048.2695
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375089.0915
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375122.2554
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375135.0072
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375184.2147
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375194.4466
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375611.5929
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375617.5377
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue accueil-et-orientation
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375627.2478
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375632.1797
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue demande-de-visa
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue demande-de-visa
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue demande-de-visa
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375748.2134
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375753.3753
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Etudes.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue pre-inscription
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746375817.5852
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue maintenance
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/kernel/Kernel.php - Kernel App Loading...
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - init time : 1746376218.696
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/http/Config.php - Loading init files
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking post request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Checking get request
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Initializing cookies values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - checking server properties
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Loading session values
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur avant traitement interceptors\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement du controleur controllers\Application pour la vue home
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/controllers/Home.php - Lancement du controleur applicatif
+[INFO  ] 04-05-2025 - /home2/boubadtp/public_html/app/App.php - Lancement de l'intercepteur aprés traitement interceptors\Application pour la vue home

@@ -1,0 +1,51 @@
+[21-Jun-2025 21:21:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function getValidator() on null in /home2/boubadtp/public_html/views/membres-empty.php:22
+Stack trace:
+#0 /home2/boubadtp/public_html/templates/home.php(226): include()
+#1 /home2/boubadtp/public_html/headers/main.php(47): include('/home2/boubadtp...')
+#2 /home2/boubadtp/public_html/screens/Application.php(89): include_once('/home2/boubadtp...')
+#3 /home2/boubadtp/public_html/screens/Authent.php(40): screens\Application->display(Object(app\App))
+#4 /home2/boubadtp/public_html/engine/Dispatcher.php(229): screens\Authent->display(Object(app\App))
+#5 /home2/boubadtp/public_html/autoloader.php(17): engine\Dispatcher::dispatch()
+#6 /home2/boubadtp/public_html/index.php(3): require_once('/home2/boubadtp...')
+#7 {main}
+  thrown in /home2/boubadtp/public_html/views/membres-empty.php on line 22
+[22-Jun-2025 05:03:31 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home2/boubadtp/public_html/owaorm/Queries/Results/Results.php:39
+Stack trace:
+#0 /home2/boubadtp/public_html/owaorm/Queries/Results/Results.php(39): mysqli_fetch_assoc(false)
+#1 /home2/boubadtp/public_html/owaorm/Objets/Orm.php(119): owaorm\Queries\Results\Results->__construct(false)
+#2 /home2/boubadtp/public_html/owaorm/Orm/Owaorm.php(69): owaorm\Objets\Orm->results(false)
+#3 /home2/boubadtp/public_html/owaorm/Owaweb/Owaweb.php(106): owaorm\Orm\Owaorm->results(false)
+#4 /home2/boubadtp/public_html/owaorm/Owadb/Owadb.php(137): owaorm\Owaweb\Owaweb->results()
+#5 /home2/boubadtp/public_html/databases/Application.php(180): owaorm\Owadb\Owadb->results()
+#6 /home2/boubadtp/public_html/screens/ajax/Villes.php(21): databases\Application->get_liste_villes_by_region(NULL)
+#7 /home2/boubadtp/public_html/engine/Dispatcher.php(229): screens\ajax\Villes->display(Object(app\App))
+#8 /home2/boubadtp/public_html/autoloader.php(17): engine\Dispatcher::dispatch()
+#9 /home2/boubadtp/public_html/index.php(3): require_once('/home2/boubadtp...')
+#10 {main}
+  thrown in /home2/boubadtp/public_html/owaorm/Queries/Results/Results.php on line 39
+[22-Jun-2025 19:52:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method forms\EtudesFormBourse::getAssurance() in /home2/boubadtp/public_html/fragments/membre-billet-form.php:47
+Stack trace:
+#0 /home2/boubadtp/public_html/fragments/etudes-dashboard-view.php(406): include()
+#1 /home2/boubadtp/public_html/views/membres-dashboard.php(24): include('/home2/boubadtp...')
+#2 /home2/boubadtp/public_html/templates/membre.php(282): include('/home2/boubadtp...')
+#3 /home2/boubadtp/public_html/headers/main.php(47): include('/home2/boubadtp...')
+#4 /home2/boubadtp/public_html/screens/Application.php(89): include_once('/home2/boubadtp...')
+#5 /home2/boubadtp/public_html/screens/Membre.php(36): screens\Application->display(Object(app\App))
+#6 /home2/boubadtp/public_html/engine/Dispatcher.php(229): screens\Membre->display(Object(app\App))
+#7 /home2/boubadtp/public_html/autoloader.php(17): engine\Dispatcher::dispatch()
+#8 /home2/boubadtp/public_html/index.php(3): require_once('/home2/boubadtp...')
+#9 {main}
+  thrown in /home2/boubadtp/public_html/fragments/membre-billet-form.php on line 47
+[22-Jun-2025 19:52:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method forms\EtudesFormBourse::getAssurance() in /home2/boubadtp/public_html/fragments/membre-billet-form.php:47
+Stack trace:
+#0 /home2/boubadtp/public_html/fragments/etudes-dashboard-view.php(406): include()
+#1 /home2/boubadtp/public_html/views/membres-dashboard.php(24): include('/home2/boubadtp...')
+#2 /home2/boubadtp/public_html/templates/membre.php(282): include('/home2/boubadtp...')
+#3 /home2/boubadtp/public_html/headers/main.php(47): include('/home2/boubadtp...')
+#4 /home2/boubadtp/public_html/screens/Application.php(89): include_once('/home2/boubadtp...')
+#5 /home2/boubadtp/public_html/screens/Membre.php(36): screens\Application->display(Object(app\App))
+#6 /home2/boubadtp/public_html/engine/Dispatcher.php(229): screens\Membre->display(Object(app\App))
+#7 /home2/boubadtp/public_html/autoloader.php(17): engine\Dispatcher::dispatch()
+#8 /home2/boubadtp/public_html/index.php(3): require_once('/home2/boubadtp...')
+#9 {main}
+  thrown in /home2/boubadtp/public_html/fragments/membre-billet-form.php on line 47
